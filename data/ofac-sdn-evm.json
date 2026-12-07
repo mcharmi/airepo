@@ -1,6 +1,6 @@
 {
   "source": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV",
-  "generated_at": "2026-12-06T13:25:30.349Z",
+  "generated_at": "2026-12-07T15:13:26.365Z",
   "count": 94,
   "addresses": [
     "0x0330070fd38ec3bb94f58fa55d40368271e9e54a",
